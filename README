@@ -1,0 +1,8 @@
+# Automatizador de Planilhas
+
+Este projeto lê dados de uma planilha Excel e gera relatórios automáticos em PDF.
+
+##  Como usar
+1. Instale dependências:
+   ```bash
+   pip install pandas openpyxl reportlab
